@@ -53,6 +53,9 @@ async function getCatalog(url) {
 
   const html = await response.text();
   const $ = cheerio.load(html);
+  console.log("HTML length:", html.length);
+console.log("Total links:", $("a[href]").length);
+console.log("HTML links:", $('a[href*=".html"]').length);
   const items = [];
   const seen = new Set();
 
