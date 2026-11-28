@@ -1,0 +1,13 @@
+{
+  "name": "zokaj-tokusatsu-addon",
+  "version": "1.0.0",
+  "description": "ZOKAJ Tokusatsu Stremio Add-on",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cheerio": "^1.0.0"
+  }
+}
