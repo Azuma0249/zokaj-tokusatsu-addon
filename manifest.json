@@ -1,0 +1,21 @@
+{
+  "id": "com.zokaj.tokusatsu",
+  "version": "1.0.0",
+  "name": "ZOKAJ Tokusatsu",
+  "description": "Katalog Kamen Rider, Super Sentai dan Tokusatsu",
+  "resources": ["catalog"],
+  "types": ["series"],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "kamen-rider",
+      "name": "Kamen Rider"
+    },
+    {
+      "type": "series",
+      "id": "super-sentai",
+      "name": "Super Sentai"
+    }
+  ],
+  "idPrefixes": ["zokaj"]
+}
